@@ -56,3 +56,7 @@ I designed the application requirements, study-tracking logic, user experience, 
 I configured and manage the Firebase infrastructure, including authentication, Firestore, security rules, App Check, hosting, and deployment.
 
 AI tools were used as part of the development process for code generation, debugging, and implementation assistance.
+
+<img width="1279" height="568" alt="image" src="https://github.com/user-attachments/assets/c656c180-ace5-40e7-912e-bd321592743c" />
+<img width="1278" height="526" alt="image" src="https://github.com/user-attachments/assets/b169f461-a6c9-4108-9894-0046ec78fa56" />
+
